@@ -1,0 +1,13 @@
+[package]
+name = "flowsurface-data"
+description = "Data aggregation, indexing, and configuration utilities for Flowsurface"
+version.workspace = true
+license = "GPL-3.0-or-later"
+edition.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[dependencies]
+serde.workspace = true
+exchange.workspace = true
+dirs-next = "2.0.0"
